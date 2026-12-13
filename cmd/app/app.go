@@ -3,6 +3,7 @@ package app
 import (
 	"context"
 
+	"rag-go-app/cmd/chat"
 	"rag-go-app/cmd/config"
 	"rag-go-app/cmd/llm"
 )
